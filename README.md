@@ -36,15 +36,15 @@ Gratuito, sem anúncios, sem conta e sem coleta de dados.
   <img src="imagens/2-trackpad.png" width="49%" alt="Trackpad com Teclado, Ditar e Controle remoto no alto">
 </p>
 <p align="center">
+  <img src="imagens/3-controle.png" width="49%" alt="Controle remoto com o celular em pé">
+  <img src="imagens/7-boasvindas.png" width="49%" alt="Ditado: fale e o texto aparece no PC">
+</p>
+<p align="center">
   <img src="imagens/4-atalhos.png" width="49%" alt="Atalhos de texto, janelas, mídia e tela">
   <img src="imagens/5-gestos.png" width="49%" alt="Gestos do trackpad">
 </p>
 <p align="center">
   <img src="imagens/6-ajustes.png" width="49%" alt="Ajustes">
-  <img src="imagens/7-boasvindas.png" width="49%" alt="Boas-vindas: teclado e ditado">
-</p>
-<p align="center">
-  <img src="imagens/3-controle.png" width="32%" alt="Controle remoto com o celular em pé">
 </p>
 
 ## Como conectar
