@@ -29,7 +29,23 @@ Gratuito, sem anúncios, sem conta e sem coleta de dados.
 
 **Controle remoto.** Com o celular em pé, como um controle de verdade: setas, OK, Voltar, Início, volume e play/pausa. Funciona no PC e em aparelhos que aceitam teclado Bluetooth, como um projetor.
 
-![Gestos do Tato](imagens/gestos.png)
+## Telas
+
+<p align="center">
+  <img src="imagens/1-inicio.png" width="49%" alt="Tela inicial: Bluetooth ou Wi-Fi e o botão Conectar">
+  <img src="imagens/2-trackpad.png" width="49%" alt="Trackpad com Teclado, Ditar e Controle remoto no alto">
+</p>
+<p align="center">
+  <img src="imagens/4-atalhos.png" width="49%" alt="Atalhos de texto, janelas, mídia e tela">
+  <img src="imagens/5-gestos.png" width="49%" alt="Gestos do trackpad">
+</p>
+<p align="center">
+  <img src="imagens/6-ajustes.png" width="49%" alt="Ajustes">
+  <img src="imagens/7-boasvindas.png" width="49%" alt="Boas-vindas: teclado e ditado">
+</p>
+<p align="center">
+  <img src="imagens/3-controle.png" width="32%" alt="Controle remoto com o celular em pé">
+</p>
 
 ## Como conectar
 
