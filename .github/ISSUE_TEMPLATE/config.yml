@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Falha de segurança
+    url: mailto:support@goklahlabs.com.br
+    about: Não abra issue pública. Escreva para support@goklahlabs.com.br.

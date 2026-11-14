@@ -1,0 +1,56 @@
+name: Problema
+description: Algo não funcionou no Tato ou no Tato para PC.
+title: "[Problema] "
+labels: ["problema"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por avisar. Falha de segurança? Não abra issue: escreva para support@goklahlabs.com.br.
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu
+      description: O que você fez, o que esperava e o que apareceu.
+    validations:
+      required: true
+  - type: dropdown
+    id: modo
+    attributes:
+      label: Como estava conectado
+      options:
+        - Bluetooth com computador
+        - Bluetooth com TV, projetor ou TV Box
+        - Wi-Fi
+        - Cabo USB
+        - Não chegou a conectar
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do app
+      description: "Em Ajustes, no rodapé (ex.: Tato 1.2.0)."
+      placeholder: "1.2.0"
+    validations:
+      required: true
+  - type: input
+    id: sistema
+    attributes:
+      label: Sistema do computador ou aparelho
+      placeholder: "Windows 11, Windows 10, projetor..."
+    validations:
+      required: true
+  - type: input
+    id: aparelho
+    attributes:
+      label: Celular
+      description: Modelo e versão do Android.
+      placeholder: "Galaxy S23, Android 16"
+    validations:
+      required: true
+  - type: input
+    id: versaopc
+    attributes:
+      label: Versão do Tato para PC (se usar Wi-Fi ou cabo)
+      placeholder: "1.2.0"
