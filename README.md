@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="imagens/icone.png" width="96" alt="Ícone do Tato">
+  <img src="imagens/icone.png" width="112" alt="Ícone do Tato">
 </p>
 
 <h1 align="center">Tato</h1>
@@ -81,6 +81,7 @@ O Tato não coleta nenhum dado: não tem conta, anúncios nem rastreamento. Tudo
 
 - **Algo não funcionou?** Abra um [Problema](../../issues/new/choose), dizendo a versão do app, o sistema do computador e o modelo do celular.
 - **Tem uma ideia?** Abra uma [Sugestão](../../issues/new/choose).
+- **Dúvidas:** escreva para **support@goklahlabs.com.br**.
 - **Achou uma falha de segurança?** Não abra issue pública: escreva para **support@goklahlabs.com.br**. Veja o [SECURITY.md](SECURITY.md).
 
 ---
@@ -89,12 +90,30 @@ O Tato não coleta nenhum dado: não tem conta, anúncios nem rastreamento. Tudo
 
 ## English
 
+![Tato](imagens/en/destaque.png)
+
 **Tato turns your Android phone into a mouse, keyboard and remote control.**
 
 - **Trackpad** with laptop gestures, **keyboard** with shortcuts, **voice dictation** (using the phone's own speech recognition, no microphone permission) and a **remote control** held upright.
 - **Bluetooth:** the phone becomes a real Bluetooth mouse and keyboard for a PC or for devices that accept a Bluetooth keyboard, such as a projector. Nothing to install (Android 9 or newer).
 - **Wi-Fi or USB cable:** for PCs without Bluetooth, with the small **Tato for PC** program for Windows 10 and 11 ([download](https://goklahlabs.com.br/tato) or [releases](../../releases/latest)). No mouse? Press **Windows + R**, type `powershell irm https://goklahlabs.com.br/tato|iex` and press **Enter**. Phone and PC pair once with two 6-digit codes; the connection is encrypted.
 - Free, no ads, no account, no data collection. The app follows your phone's language (Portuguese or English).
+
+<p align="center">
+  <img src="imagens/en/1-inicio.png" width="49%" alt="Home: Bluetooth or Wi-Fi and the Connect button">
+  <img src="imagens/en/2-trackpad.png" width="49%" alt="Trackpad with Keyboard, Dictate and Remote at the top">
+</p>
+<p align="center">
+  <img src="imagens/en/3-controle.png" width="49%" alt="Remote control with the phone held upright">
+  <img src="imagens/en/7-boasvindas.png" width="49%" alt="Dictation: speak and the text shows up on the PC">
+</p>
+<p align="center">
+  <img src="imagens/en/4-atalhos.png" width="49%" alt="Text, window, media and screen shortcuts">
+  <img src="imagens/en/5-gestos.png" width="49%" alt="Trackpad gestures">
+</p>
+<p align="center">
+  <img src="imagens/en/6-ajustes.png" width="49%" alt="Settings">
+</p>
 
 [Get it on Google Play](https://play.google.com/store/apps/details?id=com.goklahlabs.tato) · Problems and ideas: [issues](../../issues/new/choose) · Security reports: support@goklahlabs.com.br (never in a public issue).
 
