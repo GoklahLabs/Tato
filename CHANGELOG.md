@@ -2,6 +2,20 @@
 
 Só o que muda para quem usa. O app é atualizado pela Google Play; o Tato para PC está em [goklahlabs.com.br/tato](https://goklahlabs.com.br/tato) e nas [versões](../../releases).
 
+## 1.3.0 (dezembro de 2026)
+
+- **Quebra-Teclas:** jogo novo no botão **Arcade**. Destrua um teclado inteiro, no padrão brasileiro (ABNT2) ou no americano, usando o trackpad do Tato e o botão Clicar. Tem bônus, bombas, quatro níveis e três dificuldades. Joga-se com o celular deitado e não usa a internet.
+- **Desafiar:** no fim da partida, mande a imagem da sua pontuação para quem quiser.
+- **Lembretes (opcionais):** avisos de desafios e novidades, só se você disser Sim, no máximo 2 por semana. Dá para desligar nos Ajustes.
+
+## 1.2.1 (dezembro de 2026)
+
+- **Passador de slides:** apresente pelo celular, com tela preta, ir para um slide e cronômetro com aviso de tempo. Os botões de volume também passam os slides.
+- Segure o ícone do Tato para conectar direto, abrir o controle remoto ou a apresentação.
+- Telas que se ajustam melhor a celulares pequenos, grandes, com letra grande e a tablets.
+- **Fale conosco** e **Política de privacidade** nos Ajustes.
+- Correções de segurança.
+
 ## 1.2.0 (novembro de 2026)
 
 **App**

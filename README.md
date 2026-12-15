@@ -29,6 +29,10 @@ Gratuito, sem anúncios, sem conta e sem coleta de dados.
 
 **Controle remoto.** Com o celular em pé, como um controle de verdade: setas, OK, Voltar, Início, volume e play/pausa. Funciona no PC e em aparelhos que aceitam teclado Bluetooth, como um projetor.
 
+**Passador de slides.** Apresente pelo celular: avance e volte (também pelos botões de volume), deixe a tela preta, vá direto para um slide e use o cronômetro com aviso de tempo.
+
+**Quebra-Teclas.** No botão Arcade, um jogo para destruir um teclado inteiro usando o trackpad do Tato. Roda só no celular, sem internet.
+
 ## Telas
 
 <p align="center">
@@ -94,7 +98,8 @@ O Tato não coleta nenhum dado: não tem conta, anúncios nem rastreamento. Tudo
 
 **Tato turns your Android phone into a mouse, keyboard and remote control.**
 
-- **Trackpad** with laptop gestures, **keyboard** with shortcuts, **voice dictation** (using the phone's own speech recognition, no microphone permission) and a **remote control** held upright.
+- **Trackpad** with laptop gestures, **keyboard** with shortcuts, **voice dictation** (using the phone's own speech recognition, no microphone permission), a **remote control** held upright and a **slide clicker** with a timer.
+- **Keyquake:** in the Arcade, a game where you smash a whole keyboard using Tato's trackpad. It runs only on the phone, with no internet.
 - **Bluetooth:** the phone becomes a real Bluetooth mouse and keyboard for a PC or for devices that accept a Bluetooth keyboard, such as a projector. Nothing to install (Android 9 or newer).
 - **Wi-Fi or USB cable:** for PCs without Bluetooth, with the small **Tato for PC** program for Windows 10 and 11 ([download](https://goklahlabs.com.br/tato) or [releases](../../releases/latest)). No mouse? Press **Windows + R**, type `powershell irm https://goklahlabs.com.br/tato|iex` and press **Enter**. Phone and PC pair once with two 6-digit codes; the connection is encrypted.
 - Free, no ads, no account, no data collection. The app follows your phone's language (Portuguese or English).
