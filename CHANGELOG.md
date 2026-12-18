@@ -2,6 +2,15 @@
 
 Só o que muda para quem usa. O app é atualizado pela Google Play; o Tato para PC está em [goklahlabs.com.br/tato](https://goklahlabs.com.br/tato) e nas [versões](../../releases).
 
+## 1.3.2 (dezembro de 2026)
+
+- **Avaliar sem sair do app:** depois de algumas partidas, a Google Play pode mostrar o cartão de avaliação dela. Também tem o item **Avaliar na Play Store**, nos Ajustes. A nota vai para a Google Play; o Tato não recebe nem guarda a sua avaliação.
+
+## 1.3.1 (dezembro de 2026)
+
+- **Corta-Teclas:** o jogo do botão **Arcade** agora é outro. Teclas de teclado voam pela tela e você corta com o dedo. Tem combos, teclas especiais e três dificuldades; cuidado com o Delete. Joga-se com o celular em pé e não usa a internet.
+- **Aviso de versão nova:** quando sair uma atualização na Google Play, o Tato avisa e você atualiza sem sair do app.
+
 ## 1.3.0 (dezembro de 2026)
 
 - **Quebra-Teclas:** jogo novo no botão **Arcade**. Destrua um teclado inteiro, no padrão brasileiro (ABNT2) ou no americano, usando o trackpad do Tato e o botão Clicar. Tem bônus, bombas, quatro níveis e três dificuldades. Joga-se com o celular deitado e não usa a internet.
